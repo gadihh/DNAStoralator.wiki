@@ -26,6 +26,7 @@ During simulation:
   "GC_max": 0.7,
   "GC_increase": 0.5
 }
+```
 
 ## What This Means
 - Any strand containing "TGTGCTGC" will have its error rate increased by 20%.
