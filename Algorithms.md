@@ -125,6 +125,9 @@ For each base in the stutter-error-injected strand:
 
 ***
 
+
+
+
 # Number of Copies Distribution
 
 To simulate a real-life sequencing & synthesis, the app provides several methods to generate random values of number of copies for each design.
